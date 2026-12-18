@@ -1,5 +1,5 @@
-Put your birthday song here as `birthday-song.mp3`.
+`birthday-song.mp3` is a 34-second birthday music-box loop.
 
-Until then, the site plays a gentle synthesized birthday chime from the browser when you tap the music button or "OPEN YOUR PRESENT". No autoplay restrictions are bypassed.
+Replace it with your own song, or change `media.audio` in `data/config.js`.
 
-To replace: overwrite this file, or change `media.audio` in `data/config.js`.
+The music starts when he taps "OPEN YOUR PRESENT" or the ♫ button, because browsers block sound autoplay.

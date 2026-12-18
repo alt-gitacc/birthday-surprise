@@ -76,7 +76,7 @@ Photos are shown with `object-fit: contain`, so nothing important gets cropped. 
 
 ## Replacing the music
 
-- Put the file at `assets/audio/birthday-song.mp3`, or change `media.audio` in `data/config.js`.
+- A 34-second birthday music-box loop is at `assets/audio/birthday-song.mp3`. Replace that file, or change `media.audio` in `data/config.js`.
 - The music control stays visible throughout the experience.
 - Browsers block autoplay with sound, so the music starts when he taps **OPEN YOUR PRESENT** (or the ♫ button). This is intentional.
 - If no MP3 is present, a soft synthesized birthday chime plays instead.

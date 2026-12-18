@@ -80,10 +80,12 @@ window.BD = window.BD || {};
     if (ctx && ctx.state === "running") ctx.suspend();
   }
 
-  function startSynth() {
+  async function startSynth() {
     ensureSynth();
     if (!ctx) return false;
-    if (ctx.state === "suspended") ctx.resume();
+    if (ctx.state === "suspended") {
+      try { await ctx.resume(); } catch (error) {}
+    }
     var loopLength = scheduleLoop();
     if (!loopLength) return false;
     if (loopTimer !== null) clearInterval(loopTimer);
@@ -106,7 +108,7 @@ window.BD = window.BD || {};
       }
     }
 
-    if (startSynth()) {
+    if (await startSynth()) {
       playing = true;
       reflectState();
       return true;
