@@ -1,0 +1,355 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#FFF4E5">
+  <meta name="description" content="A tiny corner of the internet made just for you.">
+  <title>a little world made just for you ♥</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Caveat:wght@400;600;700&family=DM+Serif+Display&family=Press+Start+2P&family=Quicksand:wght@400;500;600;700&family=VT323&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <!-- ======================================================
+       Tiny hand-drawn icon set. No external image requests.
+       ====================================================== -->
+  <svg class="svg-sprite" aria-hidden="true" focusable="false">
+    <symbol id="ic-heart" viewBox="0 0 12 11">
+      <path d="M2 1h3v1H2zM7 1h3v1H7zM1 2h4v1H1zM7 2h4v1H7zM0 3h12v4H0zM1 7h10v2H1zM2 9h8v1H2zM3 10h6v1H3z" fill="currentColor"/>
+    </symbol>
+    <symbol id="ic-star" viewBox="0 0 16 16">
+      <path d="M8 0l1.7 5.3L15 7l-5.3 1.7L8 14l-1.7-5.3L1 7l5.3-1.7z" fill="currentColor"/>
+    </symbol>
+    <symbol id="ic-sparkle" viewBox="0 0 16 16">
+      <path d="M7 0h2v5h5v2H9v5H7V7H2V5h5z" fill="currentColor"/>
+    </symbol>
+    <symbol id="ic-bow" viewBox="0 0 24 18">
+      <path d="M11 8C8 3 3 2 2 5c-1 3 3 6 9 5zM13 8c3-5 8-6 9-3 1 3-3 6-9 5z" fill="currentColor"/>
+      <path d="M11 9l-4 8h3l3-6zM13 9l4 8h-3l-3-6z" fill="currentColor"/>
+      <circle cx="12" cy="9" r="2.2" fill="currentColor"/>
+    </symbol>
+    <symbol id="ic-cherry" viewBox="0 0 20 20">
+      <path d="M9 3c2 3 1 6-2 8M11 3c0 3 2 5 5 7" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/>
+      <circle cx="7" cy="14" r="4" fill="currentColor"/><circle cx="15" cy="14" r="4" fill="currentColor"/>
+    </symbol>
+    <symbol id="ic-flower" viewBox="0 0 20 20">
+      <circle cx="10" cy="5" r="3.6" fill="currentColor"/><circle cx="10" cy="15" r="3.6" fill="currentColor"/>
+      <circle cx="5" cy="10" r="3.6" fill="currentColor"/><circle cx="15" cy="10" r="3.6" fill="currentColor"/>
+      <circle cx="10" cy="10" r="2.4" fill="#FFF4E5"/>
+    </symbol>
+    <symbol id="ic-butterfly" viewBox="0 0 24 20">
+      <path d="M12 9C8 2 2 3 3 8c1 4 5 5 9 4zM12 9c4-7 10-6 9-1-1 4-5 5-9 4zM12 10C9 13 6 16 8 19c2 2 4-3 4-6zM12 10c3 3 6 6 4 9-2 2-4-3-4-6z" fill="currentColor"/>
+      <path d="M11 7h2v11h-2z" fill="currentColor"/>
+    </symbol>
+    <symbol id="ic-computer" viewBox="0 0 64 56">
+      <rect x="5" y="3" width="54" height="37" rx="3" fill="none" stroke="currentColor" stroke-width="3"/>
+      <rect x="11" y="9" width="42" height="25" fill="currentColor" opacity=".16"/>
+      <path d="M10 38l-2 7h48l-2-7" fill="none" stroke="currentColor" stroke-width="3"/>
+      <path d="M14 49h36v5H14z" fill="currentColor"/>
+      <path d="M18 15h8v2h-8zM18 20h14v2H18z" fill="currentColor" opacity=".55"/>
+    </symbol>
+    <symbol id="ic-envelope" viewBox="0 0 64 44">
+      <rect x="2" y="2" width="60" height="40" rx="2" fill="none" stroke="currentColor" stroke-width="2.5"/>
+      <path d="M3 3l29 21L61 3" fill="none" stroke="currentColor" stroke-width="2.5"/>
+    </symbol>
+    <symbol id="ic-cake" viewBox="0 0 64 54">
+      <path d="M8 24h48v26H8z" fill="currentColor" opacity=".18" stroke="currentColor" stroke-width="2.5"/>
+      <path d="M8 30c6 6 10-4 16 0s10-4 16 0 10-4 16 0v-6H8z" fill="currentColor" opacity=".45"/>
+      <path d="M18 24V14M32 24V11M46 24V14" stroke="currentColor" stroke-width="2.5"/>
+      <path d="M18 11c-2-3 2-4 0-7 3 2 4 5 0 7zM32 8c-2-3 2-4 0-7 3 2 4 5 0 7zM46 11c-2-3 2-4 0-7 3 2 4 5 0 7z" fill="currentColor"/>
+      <circle cx="18" cy="40" r="1.6" fill="currentColor"/><circle cx="32" cy="40" r="1.6" fill="currentColor"/><circle cx="46" cy="40" r="1.6" fill="currentColor"/>
+    </symbol>
+    <symbol id="ic-music" viewBox="0 0 24 24">
+      <path d="M9 18V5l12-2v13" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/>
+      <circle cx="6" cy="18" r="3" fill="currentColor"/><circle cx="18" cy="16" r="3" fill="currentColor"/>
+    </symbol>
+    <symbol id="ic-play" viewBox="0 0 16 16"><path d="M3 1l12 7-12 7z" fill="currentColor"/></symbol>
+    <symbol id="ic-pause" viewBox="0 0 16 16"><path d="M2 1h4v14H2zM10 1h4v14h-4z" fill="currentColor"/></symbol>
+    <symbol id="ic-replay" viewBox="0 0 16 16"><path d="M8 2a6 6 0 1 1-5.7 8h2.2A4 4 0 1 0 8 4v3L2 1v6h2V2z" fill="currentColor"/></symbol>
+    <symbol id="ic-close" viewBox="0 0 16 16"><path d="M2 1l5.5 5.5L1 13l1.6 1.6L8.5 8 14 13.6 15.6 12 10 6.5 15.6 1 14-.6 8.5 4.9 3.6-.6z" fill="currentColor"/></symbol>
+  </svg>
+
+  <div class="paper-grain" aria-hidden="true"></div>
+
+  <!-- ======================================================
+       BEFORE MIDNIGHT — the waiting room
+       ====================================================== -->
+  <section id="home" class="page page-home is-active" aria-label="Birthday countdown">
+    <div class="home-wrap">
+      <div class="home-deco deco-tl"><svg><use href="#ic-flower"></use></svg></div>
+      <div class="home-deco deco-tr"><svg><use href="#ic-bow"></use></svg></div>
+      <div class="home-deco deco-bl"><svg><use href="#ic-cherry"></use></svg></div>
+      <div class="home-deco deco-br"><svg><use href="#ic-sparkle"></use></svg></div>
+
+      <div class="computer-illustration" aria-hidden="true">
+        <svg><use href="#ic-computer"></use></svg>
+        <div class="computer-screen">
+          <span>loading surprise...</span>
+          <svg><use href="#ic-heart"></use></svg>
+          <span class="blink-block"></span>
+        </div>
+      </div>
+
+      <div class="window waiting-window">
+        <div class="window-bar">
+          <span class="window-dots" aria-hidden="true"><i></i><i></i><i></i></span>
+          <span class="window-title">surprise.exe</span>
+          <span class="window-buttons" aria-hidden="true">_ &nbsp;□ &nbsp;×</span>
+        </div>
+        <div class="window-body">
+          <p class="eyebrow" id="home-teaser">✿ a little surprise is waiting for you ✿</p>
+          <p class="for-name">a little world made just for <span data-name>you</span></p>
+          <h1 id="home-heading">pssst... someone's birthday is almost here!</h1>
+          <p class="subtitle"><span id="home-subtitle">I made a little something for you. But you'll have to wait until midnight...</span><span class="cursor" aria-hidden="true">|</span></p>
+
+          <div class="countdown" id="countdown" role="timer" aria-live="off">
+            <div class="time-box"><span class="time-number" id="cd-days">00</span><span class="time-label">DAYS</span></div>
+            <div class="time-box"><span class="time-number" id="cd-hours">00</span><span class="time-label">HOURS</span></div>
+            <div class="time-box"><span class="time-number" id="cd-minutes">00</span><span class="time-label">MINUTES</span></div>
+            <div class="time-box"><span class="time-number" id="cd-seconds">00</span><span class="time-label">SECONDS</span></div>
+          </div>
+
+          <p class="unlock-note"><svg><use href="#ic-star"></use></svg> <span id="home-unlock">your surprise unlocks when the clock strikes twelve &lt;3</span> <svg><use href="#ic-star"></use></svg></p>
+
+          <button class="retro-btn" id="excited-btn" type="button">I'm excited!</button>
+          <p class="excited-msg" id="excited-msg" role="status" hidden></p>
+        </div>
+      </div>
+
+      <div class="envelope-mini" aria-hidden="true">
+        <svg><use href="#ic-envelope"></use></svg>
+        <span>for you ♥</span>
+      </div>
+    </div>
+
+    <button class="preview-btn" id="preview-btn" type="button" hidden>check inside ♥</button>
+
+    <div class="status-bar">
+      <span>♥ made with love, just for you</span>
+      <span class="status-right">asia/kathmandu &nbsp;•&nbsp; 12:00 AM</span>
+    </div>
+  </section>
+
+  <!-- ======================================================
+       THE REVEAL
+       ====================================================== -->
+  <section id="surprise" class="page page-surprise" aria-label="Birthday surprise" hidden>
+    <span id="home"></span>
+    <div class="reveal-stage" id="reveal-stage">
+      <div class="confetti-layer" id="confetti-layer" aria-hidden="true"></div>
+      <div class="float-layer" id="float-layer" aria-hidden="true"></div>
+
+      <div class="cake-wrap">
+        <svg class="cake-icon"><use href="#ic-cake"></use></svg>
+        <span class="cake-glow" aria-hidden="true"></span>
+      </div>
+
+      <p class="reveal-shout" id="reveal-shout">WAIT... IT'S YOUR BIRTHDAY!!!</p>
+      <h1 class="reveal-heading" id="reveal-heading">HAPPY BIRTHDAY,<br>Biruuuu!</h1>
+      <p class="reveal-sub" id="reveal-sub">mero pyaruuu biruuuu</p>
+
+      <div class="window announce-window" id="announcement">
+        <div class="window-bar">
+          <span class="window-dots" aria-hidden="true"><i></i><i></i><i></i></span>
+          <span class="window-title">a very important announcement</span>
+          <span class="window-buttons" aria-hidden="true">_ &nbsp;□ &nbsp;×</span>
+        </div>
+        <div class="window-body announce-body">
+          <svg class="announce-heart"><use href="#ic-heart"></use></svg>
+          <p>Congratulations! You've officially unlocked your birthday surprise.</p>
+          <button class="retro-btn retro-btn-red" id="open-present" type="button">OPEN YOUR PRESENT &lt;3</button>
+          <small class="music-hint" id="music-hint">tap to start the birthday music ♫</small>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ======================================================
+       VIDEO
+       ====================================================== -->
+  <section id="video" class="page" aria-label="Birthday video" hidden>
+    <div class="window section-window">
+      <div class="window-bar">
+        <span class="window-dots" aria-hidden="true"><i></i><i></i><i></i></span>
+        <span class="window-title">a_little_film.mov</span>
+        <span class="window-buttons" aria-hidden="true">_ &nbsp;□ &nbsp;×</span>
+      </div>
+      <div class="window-body">
+        <p class="eyebrow">♫ ♥ ♫</p>
+        <h2>A LITTLE VIDEO JUST FOR YOU</h2>
+        <p class="section-sub">because words aren't always enough...</p>
+
+        <div class="player">
+          <div class="player-screen">
+            <video id="birthday-video" playsinline preload="metadata"></video>
+            <div class="player-placeholder" id="video-placeholder">
+              <svg><use href="#ic-computer"></use></svg>
+              <strong>your video goes here ♥</strong>
+              <small>drop your video into assets/video/</small>
+            </div>
+            <button class="big-play" id="video-big-play" type="button" aria-label="Play video">
+              <svg><use href="#ic-play"></use></svg>
+            </button>
+          </div>
+          <div class="player-controls">
+            <button class="control-btn" id="video-toggle" type="button" aria-label="Play"><svg><use href="#ic-play"></use></svg></button>
+            <input type="range" id="video-progress" min="0" max="100" value="0" step="0.1" aria-label="Video progress">
+            <span class="video-time" id="video-time">0:00 / 0:00</span>
+            <button class="control-btn" id="video-replay" type="button" aria-label="Replay video"><svg><use href="#ic-replay"></use></svg></button>
+          </div>
+        </div>
+        <p class="player-caption">press play, and let me say it properly ♥</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ======================================================
+       LOVE LETTER
+       ====================================================== -->
+  <section id="letter" class="page" aria-label="Love letter" hidden>
+    <div class="window section-window letter-window">
+      <div class="window-bar">
+        <span class="window-dots" aria-hidden="true"><i></i><i></i><i></i></span>
+        <span class="window-title">dear_you.txt</span>
+        <span class="window-buttons" aria-hidden="true">_ &nbsp;□ &nbsp;×</span>
+      </div>
+      <div class="window-body">
+        <p class="eyebrow">✿ ✿ ✿</p>
+        <h2>A LITTLE LETTER FOR YOU...</h2>
+        <p class="section-sub">I wrote this with my whole heart.</p>
+
+        <div class="letter-stage">
+          <button class="envelope" id="envelope" type="button" aria-expanded="false" aria-controls="letter-sheet">
+            <span class="envelope-flap"></span>
+            <span class="envelope-stamp">♥<small>to you</small></span>
+            <span class="wax-seal"><svg><use href="#ic-heart"></use></svg></span>
+            <span class="sr-only">Open the letter</span>
+          </button>
+          <p class="envelope-hint" id="envelope-hint">tap the envelope to open ♥</p>
+
+          <article class="letter-sheet" id="letter-sheet" hidden>
+            <div class="letter-paper">
+              <div class="letter-doodles" aria-hidden="true">
+                <svg class="ld-1"><use href="#ic-heart"></use></svg>
+                <svg class="ld-2"><use href="#ic-sparkle"></use></svg>
+                <svg class="ld-3"><use href="#ic-flower"></use></svg>
+              </div>
+              <p class="letter-salutation" id="letter-salutation"></p>
+              <div class="letter-paragraphs" id="letter-paragraphs"></div>
+              <p class="letter-closing" id="letter-closing"></p>
+              <p class="letter-signature" id="letter-signature"></p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ======================================================
+       MEMORIES — scrapbook, reasons, final page
+       ====================================================== -->
+  <section id="memories" class="page" aria-label="Our memories" hidden>
+    <div class="window section-window">
+      <div class="window-bar">
+        <span class="window-dots" aria-hidden="true"><i></i><i></i><i></i></span>
+        <span class="window-title">our_little_scrapbook</span>
+        <span class="window-buttons" aria-hidden="true">_ &nbsp;□ &nbsp;×</span>
+      </div>
+      <div class="window-body">
+        <p class="eyebrow">♥ ♥ ♥</p>
+        <h2>OUR FIVE FAVOURITE MOMENTS</h2>
+        <p class="section-sub">a tiny scrapbook of us — tap a photo to see it bigger</p>
+
+        <div class="scrapbook" id="scrapbook"></div>
+      </div>
+    </div>
+
+    <div class="window section-window reasons-window">
+      <div class="window-bar">
+        <span class="window-dots" aria-hidden="true"><i></i><i></i><i></i></span>
+        <span class="window-title">why_you.exe</span>
+        <span class="window-buttons" aria-hidden="true">_ &nbsp;□ &nbsp;×</span>
+      </div>
+      <div class="window-body">
+        <p class="eyebrow">✿ collect them all ✿</p>
+        <h2>A FEW REASONS WHY YOU'RE MY FAVOURITE PERSON</h2>
+        <p class="section-sub">tap each sticker to flip it over</p>
+        <div class="reasons-grid" id="reasons-grid"></div>
+      </div>
+    </div>
+
+    <div class="window section-window final-window">
+      <div class="window-bar">
+        <span class="window-dots" aria-hidden="true"><i></i><i></i><i></i></span>
+        <span class="window-title">one_last_thing.txt</span>
+        <span class="window-buttons" aria-hidden="true">_ &nbsp;□ &nbsp;×</span>
+      </div>
+      <div class="window-body final-body">
+        <div class="final-deco final-deco-1" aria-hidden="true"><svg><use href="#ic-butterfly"></use></svg></div>
+        <div class="final-deco final-deco-2" aria-hidden="true"><svg><use href="#ic-cherry"></use></svg></div>
+        <div class="final-deco final-deco-3" aria-hidden="true"><svg><use href="#ic-star"></use></svg></div>
+
+        <p class="eyebrow">✿ the very last page ✿</p>
+        <h2>ONE LAST LITTLE THING...</h2>
+
+        <div class="final-polaroid" id="final-polaroid">
+          <div class="tape"></div>
+          <img id="final-image" alt="A favourite photo of us">
+          <p class="final-caption">us, my favourite thing ♥</p>
+          <span class="final-stamp">made with love<small>just for you</small></span>
+        </div>
+
+        <p class="final-wish" id="final-one"></p>
+        <p class="final-wish" id="final-two"></p>
+        <p class="final-sign" id="final-sign"></p>
+        <p class="final-signature" id="final-signature"></p>
+        <p class="our-start" id="our-start"></p>
+
+        <button class="retro-btn" id="replay-btn" type="button"><svg><use href="#ic-replay"></use></svg> replay the surprise</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- ======================================================
+       PERSISTENT UI
+       ====================================================== -->
+  <nav class="retro-nav" id="retro-nav" aria-label="Birthday navigation" hidden>
+    <a href="#home" data-nav="home"><svg><use href="#ic-heart"></use></svg><span>HOME</span></a>
+    <a href="#surprise" data-nav="surprise"><svg><use href="#ic-sparkle"></use></svg><span>SURPRISE</span></a>
+    <a href="#video" data-nav="video"><svg><use href="#ic-play"></use></svg><span>VIDEO</span></a>
+    <a href="#letter" data-nav="letter"><svg><use href="#ic-envelope"></use></svg><span>LETTER</span></a>
+    <a href="#memories" data-nav="memories"><svg><use href="#ic-flower"></use></svg><span>MEMORIES</span></a>
+  </nav>
+
+  <div class="music-dock" id="music-dock" hidden>
+    <button class="music-toggle" id="music-toggle" type="button" aria-label="Play birthday music" aria-pressed="false">
+      <svg><use href="#ic-music"></use></svg>
+    </button>
+    <div class="music-info">
+      <span class="music-label">happy birthday ♫</span>
+      <input type="range" id="music-volume" min="0" max="1" step="0.05" value="0.7" aria-label="Music volume">
+    </div>
+  </div>
+
+  <div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-label="Enlarged photograph" hidden>
+    <button class="lightbox-close" id="lightbox-close" type="button" aria-label="Close photo"><svg><use href="#ic-close"></use></svg></button>
+    <figure>
+      <img id="lightbox-image" alt="">
+      <figcaption id="lightbox-caption"></figcaption>
+    </figure>
+  </div>
+
+  <script src="data/config.js"></script>
+  <script src="data/letter.js"></script>
+  <script src="data/memories.js"></script>
+  <script src="data/reasons.js"></script>
+  <script src="js/countdown.js"></script>
+  <script src="js/music.js"></script>
+  <script src="js/animations.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>
